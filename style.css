@@ -269,7 +269,6 @@ h2 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.06; letter-spacing: -0.
 .status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; }
 .status.soon::before { background: #E9C46A; }
 .status.dev::before { background: var(--accent); }
-.status.live::before { background: #2E9E6B; }
 a.status { position: relative; z-index: 4; text-decoration: none; font-weight: 600; }
 a.status:hover { text-decoration: underline; }
 a.status:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
@@ -344,3 +343,7 @@ footer { padding: 24px 0 48px; }
   .facts span { text-align: left; }
   .cta { padding: 72px 22px; border-radius: 28px; }
 }
+
+.gp-badge { position: relative; z-index: 4; display: inline-flex; align-self: flex-start; margin-top: auto; line-height: 0; border-radius: 10px; }
+.gp-badge img { display: block; height: 72px; width: auto; margin: -9px; }
+.gp-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
