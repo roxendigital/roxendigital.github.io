@@ -269,6 +269,10 @@ h2 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.06; letter-spacing: -0.
 .status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; }
 .status.soon::before { background: #E9C46A; }
 .status.dev::before { background: var(--accent); }
+.status.live::before { background: #2E9E6B; }
+a.status { position: relative; z-index: 4; text-decoration: none; font-weight: 600; }
+a.status:hover { text-decoration: underline; }
+a.status:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
 .more { margin-top: 28px; color: var(--muted); font-size: 15px; }
 
 /* About */
