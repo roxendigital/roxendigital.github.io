@@ -246,23 +246,17 @@ h2 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.06; letter-spacing: -0.
 .app-media { position: relative; height: 300px; overflow: hidden; display: flex; justify-content: center; }
 .t-sysdia .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(47,91,234,0.55), transparent 70%), #0C1224; }
 .t-noor .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(57,73,171,0.6), transparent 70%), radial-gradient(200px 140px at 70% 90%, rgba(233,196,106,0.18), transparent 70%), #0D1022; }
-.t-lettermoth .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(140,192,255,0.25), transparent 70%), #0E1220; align-items: center; }
+.t-spellpark .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(92,84,230,0.55), transparent 70%), #0F1022; }
 .app-media .phone { position: relative; left: auto; top: 36px; width: 210px; border-radius: 36px; padding: 7px; transform: none; }
 .app-media .phone img { border-radius: 30px; }
 .app-media.pair { gap: 14px; }
 .app-media.pair .phone { width: 150px; border-radius: 28px; padding: 6px; top: 30px; }
 .app-media.pair .phone img { border-radius: 23px; }
 .app-media.pair .phone + .phone { top: 52px; }
-.tiles { display: flex; gap: 10px; }
-.tiles span { width: 58px; height: 66px; border-radius: 12px; display: grid; place-items: center; font-family: var(--display); font-weight: 600; font-size: 30px; color: var(--text); background: rgba(255,255,255,0.06); border: 1px solid var(--line-2); }
-.tiles .on { background: rgba(43,138,255,0.22); border-color: rgba(43,138,255,0.6); color: #DDEBFF; }
-.tiles .blank { border-style: dashed; background: transparent; }
-@media (max-width: 720px) { .tiles span { width: 48px; height: 56px; font-size: 24px; } }
 .app-meta { padding: 24px 26px 26px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; flex: 1; }
 .app-meta p { color: var(--muted); font-size: 15px; }
 .app-id { display: flex; align-items: center; gap: 12px; }
-.app-id img, .mono-icon { width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 0 0 1px rgba(255,255,255,0.12); }
-.mono-icon { display: grid; place-items: center; background: #1B2338; font-family: var(--display); font-weight: 700; color: var(--accent-soft); }
+.app-id img { width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 0 0 1px rgba(255,255,255,0.12); }
 .app-id strong { font-family: var(--display); font-size: 18px; font-weight: 600; letter-spacing: -0.015em; display: block; line-height: 1.2; }
 .app-id div span { display: block; font-size: 13px; color: var(--muted); }
 .status { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; font-size: 13.5px; color: var(--soft); }
