@@ -236,30 +236,26 @@ h2 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.06; letter-spacing: -0.
 .steps p { color: var(--muted); font-size: 15px; }
 .steps .out { display: block; margin-top: 16px; font-size: 13.5px; color: var(--soft); }
 
-/* Work: scalable app grid */
-.apps-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-.app-card {
-  border-radius: var(--r-xl); border: 1px solid var(--line); overflow: hidden;
+/* Work: compact app tiles */
+.apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.app-tile {
+  position: relative; display: flex; flex-direction: column; gap: 12px; padding: 20px;
+  border-radius: var(--r-xl); border: 1px solid var(--line);
   background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
-  display: flex; flex-direction: column;
+  transition: border-color .2s;
 }
-.app-card { position: relative; transition: border-color .2s, transform .2s; }
-.app-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
+.app-tile:hover { border-color: var(--line-2); }
+.app-tile .app-id img { border-radius: 12px; }
+.app-tile p { color: var(--muted); font-size: 14px; }
+.app-tile .gp-badge img { height: 56px; margin: -7px; }
 .app-link { color: inherit; text-decoration: none; }
 .app-link::after { content: ""; position: absolute; inset: 0; z-index: 3; border-radius: inherit; }
 .app-link:focus-visible { outline: none; }
 .app-link:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -2px; }
-.app-media { position: relative; height: 300px; overflow: hidden; display: flex; justify-content: center; }
-.t-sysdia .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(47,91,234,0.55), transparent 70%), #0C1224; }
-.t-noor .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(57,73,171,0.6), transparent 70%), radial-gradient(200px 140px at 70% 90%, rgba(233,196,106,0.18), transparent 70%), #0D1022; }
-.t-spellpark .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(92,84,230,0.55), transparent 70%), #0F1022; }
-.t-arrowskip .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(102,155,188,0.55), transparent 70%), #0A1626; }
-.t-liniblock .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(255,0,84,0.55), transparent 70%), #220A16; }
-.app-media .phone { position: relative; left: auto; top: 36px; width: 210px; border-radius: 36px; padding: 7px; transform: none; }
-.app-media .phone img { border-radius: 30px; }
-.app-media.pair { gap: 14px; }
-.app-media.pair .phone { width: 150px; border-radius: 28px; padding: 6px; top: 30px; }
-.app-media.pair .phone img { border-radius: 23px; }
+.app-tile .app-id { display: flex; align-items: center; gap: 12px; }
+.app-tile .app-id strong { display: block; font-size: 16px; }
+.app-tile .app-id span { display: block; font-size: 13px; color: var(--soft); }
+
 .app-media.pair .phone + .phone { top: 52px; }
 .app-meta { padding: 24px 26px 26px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; flex: 1; }
 .app-meta p { color: var(--muted); font-size: 15px; }
