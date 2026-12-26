@@ -254,6 +254,7 @@ h2 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.06; letter-spacing: -0.
 .t-noor .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(57,73,171,0.6), transparent 70%), radial-gradient(200px 140px at 70% 90%, rgba(233,196,106,0.18), transparent 70%), #0D1022; }
 .t-spellpark .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(92,84,230,0.55), transparent 70%), #0F1022; }
 .t-arrowskip .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(102,155,188,0.55), transparent 70%), #0A1626; }
+.t-liniblock .app-media { background: radial-gradient(360px 240px at 50% 100%, rgba(255,0,84,0.55), transparent 70%), #220A16; }
 .app-media .phone { position: relative; left: auto; top: 36px; width: 210px; border-radius: 36px; padding: 7px; transform: none; }
 .app-media .phone img { border-radius: 30px; }
 .app-media.pair { gap: 14px; }
